@@ -46,12 +46,12 @@ This is the ellapsed time bewteen the last execution and now.
 `api.canAffort(objectId, quantity) : bool` --> Returns true if you have enougth money to buy the object.
 
 
-### transportation
+### Transportation
 
 `api.canCarry(objectId, quantity) : bool`--> Sell an object to a station or another agent.
 
 
-### banking
+### Banking
 
 `api.accountValue() : float` --> Return the current value of you account.
 
