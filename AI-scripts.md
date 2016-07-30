@@ -43,6 +43,8 @@ This is the ellapsed time bewteen the last execution and now.
 
 `api.sell(objectId, recipientId, quantity) : bool`--> Sell an object to a station or another agent.
 
+`api.canAffort(objectId, quantity) : bool` --> Returns true if you have enougth money to buy the object.
+
 
 ### transportation
 
