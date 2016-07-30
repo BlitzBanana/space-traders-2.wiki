@@ -1,4 +1,4 @@
-# AI scripts (Not implemented yet)
+# (Not implemented yet)
 
 When you create you AI script, you have to return a function wich will handle the entity update:
 
