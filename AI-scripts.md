@@ -33,6 +33,8 @@ This is the ellapsed time bewteen the last execution and now.
 
 `api.dockAt(stationId) : bool`--> Dock your ship to the station, returns false if you can't dock.
 
+`api.stop() : bool`--> Stop all current actions, returns false if can't stop.
+
 
 ### Trading
 
@@ -44,12 +46,12 @@ This is the ellapsed time bewteen the last execution and now.
 
 `api.sell(objectId, stationId, quantity) : bool`--> Sell an object to a station.
 
-`api.canAffort(objectId, quantity) : bool` --> Returns true if you have enougth money to buy the object.
+`api.canAffort(objectId, stationId, quantity) : bool` --> Returns true if you have enougth money to buy the object.
 
 
 ### Transportation
 
-`api.canCarry(objectId, quantity) : bool`--> Sell an object to a station or another agent.
+`api.canCarry(objectId, quantity) : bool`--> Return true if your cargohold is large enough to carry the object.
 
 `api.give(objectId, quantity, recipientId) : bool` --> Transfert some wares to another agent or a station without asking money in return.
 
@@ -60,7 +62,7 @@ This is the ellapsed time bewteen the last execution and now.
 
 `api.requestLoan(amount, duration) : int`--> Ask a loan to the bank, returns the interests rate. The loan is refused if response is -1.
 
-`api.makeLoan(amount, duration)`--> Make a loan, you account is instantly credited by the amount. The loan charges are applied every hour.
+`api.makeLoan(amount, duration) : bool`--> Make a loan, you account is instantly credited by the amount. The loan charges are applied every hour.
 
 
 ## Example
