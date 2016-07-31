@@ -31,17 +31,18 @@ This is the ellapsed time bewteen the last execution and now.
 
 `api.moveTo(x, y) : bool`--> Move to the given position, returns false if we can't go there.
 
-`api.dockAt(stationId) : bool`--> dock your ship to the station, returns false if you can't dock.
+`api.dockAt(stationId) : bool`--> Dock your ship to the station, returns false if you can't dock.
+
 
 ### Trading
 
-`api.proposeDeal(objectId, recipientId, quantity) : bool`--> Propose a deal to a station or another agent.
+`api.getSellList(stationId) : Array`--> Get the list of items wich are salable to the station.
 
-`api.requestDeal(objectId, recipientId, quantity) : bool`--> Request a deal to a station or another agent.
+`api.getBuyList(stationId) : Array`--> Get the list of items wich are sold by the station.
 
-`api.buy(objectId, recipientId, quantity) : bool`--> Buy an object to a station or another agent.
+`api.buy(objectId, stationId, quantity) : bool`--> Buy an object to a station.
 
-`api.sell(objectId, recipientId, quantity) : bool`--> Sell an object to a station or another agent.
+`api.sell(objectId, stationId, quantity) : bool`--> Sell an object to a station.
 
 `api.canAffort(objectId, quantity) : bool` --> Returns true if you have enougth money to buy the object.
 
@@ -49,6 +50,8 @@ This is the ellapsed time bewteen the last execution and now.
 ### Transportation
 
 `api.canCarry(objectId, quantity) : bool`--> Sell an object to a station or another agent.
+
+`api.give(objectId, quantity, recipientId) : bool` --> Transfert some wares to another agent or a station without asking money in return.
 
 
 ### Banking
